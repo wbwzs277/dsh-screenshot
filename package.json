@@ -1,0 +1,15 @@
+{
+  "name": "dsh-screenshot-repo",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Region screenshot for the DeepSeek Harness composer on Windows 10/11 (package: packages/windows).",
+  "license": "MIT",
+  "workspaces": [
+    "packages/windows"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dcmwfg/dsh-screenshot.git"
+  }
+}
